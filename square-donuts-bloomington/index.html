@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; img-src 'self' data: blob:; font-src 'self' data:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Square Donuts Bloomington · Square since 1967</title>
+<meta name="description" content="Square yeast donuts at 1280 N College Ave (drive-thru) and 3878 W 3rd St, Bloomington. Build a dozen for pickup. A website concept by Built by SAHR.">
+<meta name="claude:search" content="Website concept for Square Donuts in Bloomington, Indiana. Cream, warm black and deep red, real photos from squaredonuts.com, interactive build-a-dozen box, two shops with drive-thru, late-night hours, story since 1967 and demo sign-in.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#A31D18">
+<meta property="og:type" content="website"><meta property="og:image" content="img/x-glazed-close.webp"><meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="Square Donuts Bloomington · Square since 1967"><meta property="og:description" content="Square yeast donuts at 1280 N College Ave (drive-thru) and 3878 W 3rd St, Bloomington. Build a dozen for pickup. A website concept by Built by SAHR.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Bakery", "name": "Square Donuts", "servesCuisine": "Donut shop", "address": {"@type": "PostalAddress", "streetAddress": "1280 N College Ave", "addressLocality": "Bloomington", "addressRegion": "IN", "postalCode": "47404", "addressCountry": "US"}, "telephone": "+1-812-337-0100", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "06:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "06:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "06:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "06:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "06:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "06:00", "closes": "14:00"}]}</script>
+<style>@font-face{font-family:'Alfa Slab One';src:url(fonts/alfa-slab-one-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Figtree';src:url(fonts/figtree-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Figtree';src:url(fonts/figtree-latin-500-normal.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Figtree';src:url(fonts/figtree-latin-600-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--fb);overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+h1,h2,h3{margin:0;font-family:var(--fd);text-wrap:balance}
+p,ul,ol,figure{margin:0}
+::selection{background:var(--accent);color:var(--on-accent)}
+:focus-visible{outline:2px solid var(--focus,var(--accent));outline-offset:3px;border-radius:4px}
+.wrap{width:min(var(--max,1200px),100% - 2*var(--gut,clamp(20px,4vw,48px)));margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:99;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:6px}
+.skip:focus{top:12px}
+.concept{font:500 .82rem/1.4 var(--fb);text-align:center;padding:8px 16px;background:var(--concept-bg,var(--ink));color:var(--concept-ink,var(--bg))}
+.concept a{font-weight:700}
+
+/* three-color tokens: every site sets --c1 (dominant) --c2 (secondary) --c3 (accent); the rest are mixes */
+:root{--bg:var(--c1);--ink:var(--c2);--accent:var(--c3);--muted:color-mix(in srgb,var(--c2) 76%,var(--c1));--line:color-mix(in srgb,var(--c2) 15%,var(--c1));--line-strong:color-mix(in srgb,var(--c2) 42%,var(--c1));--surface:color-mix(in srgb,var(--c2) 5%,var(--c1));--field:color-mix(in srgb,var(--c1) 70%,#fff 0%);--concept-bg:var(--c2);--concept-ink:var(--c1)}
+/* buttons */
+.btn{--h:54px;display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:var(--h);padding:0 1.9em;border:0;border-radius:var(--radius,2px);font:600 .98rem/1 var(--fb);letter-spacing:var(--btn-track,0);text-transform:var(--btn-case,none);text-decoration:none;cursor:pointer;white-space:nowrap;
+  transition:transform 160ms cubic-bezier(.23,1,.32,1),background-color 200ms ease,color 200ms ease;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.98);transition-duration:100ms}
+.btn-main{background:var(--accent);color:var(--on-accent)}
+@media (hover:hover) and (pointer:fine){.btn-main:hover{background:color-mix(in srgb,var(--accent) 84%,var(--c2))}}
+.btn-line{--h:auto;min-height:44px;padding:0 2px;background:none;color:inherit;border-bottom:1.5px solid currentColor;border-radius:0}
+@media (hover:hover) and (pointer:fine){.btn-line:hover{color:var(--accent);border-color:var(--accent)}}
+.btn-sm{--h:42px;padding:0 1.2em;font-size:.9rem}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.link-btn{background:none;border:0;padding:8px 2px;font:500 .95rem var(--fb);color:inherit;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em}
+
+/* status pill */
+[data-open]{display:inline-flex;align-items:center;gap:.55em;font-weight:500}
+[data-open]::before{content:"";width:.55em;height:.55em;border-radius:50%;background:var(--muted);flex:none}
+[data-open].is-open::before{background:var(--accent)}
+
+/* hours */
+.hours{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.hours th,.hours td{padding:12px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:500}
+.hours td{text-align:right}
+.hours tr.closed td{color:var(--muted)}
+.hours tr.today th,.hours tr.today td{font-weight:700;color:var(--today,var(--ink))}
+
+/* reveal */
+.js .rise{opacity:0;transform:translateY(16px);transition:opacity 700ms cubic-bezier(.23,1,.32,1),transform 700ms cubic-bezier(.23,1,.32,1)}
+.js .rise.in{opacity:1;transform:none}
+
+/* floating box button */
+.boxbtn{position:fixed;right:20px;bottom:20px;z-index:40;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity 200ms ease,transform 200ms cubic-bezier(.23,1,.32,1)}
+.boxbtn.show{opacity:1;transform:none;pointer-events:auto}
+
+/* dialogs */
+dialog{width:min(540px,calc(100% - 24px));max-height:calc(100dvh - 24px);border:0;padding:0;border-radius:var(--dlg-radius,18px);background:var(--surface,var(--bg));color:var(--ink);box-shadow:0 30px 80px -24px color-mix(in srgb,var(--c2) 55%,transparent)}
+dialog::backdrop{background:color-mix(in srgb,var(--c2) 60%,transparent)}
+dialog[open]{animation:dlg 240ms cubic-bezier(.23,1,.32,1)}
+@keyframes dlg{from{opacity:0;transform:scale(.96)}}
+.dlg{padding:clamp(22px,4vw,32px);display:grid;gap:16px}
+.dlg-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.dlg h2{font-size:1.7rem;line-height:1.1}
+.x{width:44px;height:44px;border-radius:var(--radius,2px);border:1px solid var(--line);background:transparent;color:inherit;font:400 1.4rem/1 var(--fb);cursor:pointer}
+.note{font-size:.9rem;line-height:1.5;color:var(--muted)}
+.lines{list-style:none;padding:0;display:grid;gap:10px}
+.lines li{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center}
+.lines li.empty{display:block;color:var(--muted)}
+.lines .noimg{width:56px;height:56px;border-radius:10px;display:grid;place-items:center;background:var(--line);font:700 1.3rem var(--fd)}
+.lines img{width:56px;height:56px;object-fit:cover;border-radius:10px}
+.lines b{display:block;font-weight:600;line-height:1.25}.lines span{font-size:.88rem;color:var(--muted)}
+.total{display:flex;justify-content:space-between;font-weight:700;font-size:1.15rem;padding-top:12px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line-strong);border-radius:var(--radius,2px)}
+.qty button{width:40px;height:40px;border:0;background:none;color:inherit;font:500 1.2rem/1 var(--fb);cursor:pointer;border-radius:999px}
+.qty output{min-width:22px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:.92rem}
+input,select,textarea{font:400 16px/1.4 var(--fb);color:var(--ink);background:transparent;border:1.5px solid var(--line-strong,var(--line));border-radius:10px;padding:12px 14px;width:100%}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--focus,var(--accent));outline-offset:1px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:460px){.two{grid-template-columns:1fr}}
+.dlg .btn{width:100%}
+.ok{text-align:center;justify-items:center}
+.ok-num{font:700 2.4rem/1 var(--fd)}
+.punch{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:8px}
+.punch i{aspect-ratio:1;border-radius:50%;border:1.5px dashed var(--muted)}
+.punch i.on{border:0;background:var(--accent)}
+.past{list-style:none;padding:0;display:grid;gap:8px;margin-top:8px}
+.past li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+
+/* footer privacy */
+.privacy{font-size:.85rem;line-height:1.5;opacity:.85}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rise{opacity:1;transform:none}}
+[hidden]{display:none!important}
+@media (max-width:380px){.top .btn-sm{--h:40px;padding:0 .8em;font-size:.86rem}.top .link-btn{font-size:.9rem}.top .act,.top .top-act,.top .nr{gap:8px!important}}
+.top .link-btn,.top .btn{white-space:nowrap}
+.top .mark{white-space:nowrap}
+@media (max-width:400px){.top .mark{font-size:1.25rem}.top .mark span,.top .mark small{display:none}}
+@media (max-width:380px){.top-in{gap:12px}.act{gap:12px!important}.top .mark{font-size:1.2rem!important}}
+@media (max-width:400px){.top .btn-sm{padding:0 .85em!important;letter-spacing:.04em!important}.top .link-btn{font-size:.86rem}.top .mark{font-size:1.1rem!important}}
+@media (max-width:340px){.top .mark{font-size:1rem!important}.top .link-btn{font-size:.8rem}}
+
+blockquote{hanging-punctuation:first}
+.hf{display:grid!important;gap:4px!important;margin-top:28px}.hf span+span::before{display:none!important}
+
+
+:root{--c1:#F2E0C6;--c2:#1F1714;--c3:#A31D18;--on-accent:#F2E0C6;--fd:'Alfa Slab One',Rockwell,serif;--fb:'Figtree',system-ui,sans-serif;--radius:0px;--max:1240px}
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--c1) 94%,transparent);backdrop-filter:blur(10px);border-bottom:2px solid var(--c2)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:70px}
+.mark{display:flex;align-items:center;gap:10px;font:400 1.4rem/1 var(--fd);text-decoration:none;color:var(--c2);white-space:nowrap}
+.sq{width:20px;height:20px;background:var(--c3);flex:none;box-shadow:inset 0 0 0 5px var(--c3),inset 0 0 0 9px var(--c1)}
+.top nav{display:flex;gap:32px;font-weight:500}.top nav a{text-decoration:none}
+@media (hover:hover){.top nav a:hover{color:var(--c3)}}
+.act{display:flex;align-items:center;gap:20px}
+@media (max-width:820px){.top nav{display:none}}
+h1,h2{font-family:var(--fd);font-weight:400;letter-spacing:-.005em}
+h2{font-size:clamp(2rem,3.8vw,3.2rem);line-height:1.05}
+.hero{padding:clamp(36px,5vw,72px) 0 clamp(56px,7vw,96px)}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.hero h1{font-size:clamp(2.8rem,min(6vw,10svh),5.6rem);line-height:.98;max-width:9ch}
+.lede{margin-top:22px;font-size:1.12rem;line-height:1.6;max-width:40ch}
+.hero [data-open]{margin-top:20px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:26px;margin-top:28px}
+.hero-pic{position:relative}
+.hero-pic img{width:100%;aspect-ratio:1;object-fit:cover;position:relative;z-index:1}
+.hero-pic::before{content:"";position:absolute;inset:clamp(14px,2vw,24px) calc(clamp(14px,2vw,24px) * -1) calc(clamp(14px,2vw,24px) * -1) clamp(14px,2vw,24px);background:var(--c3)}
+@media (max-width:820px){.hero-in{grid-template-columns:1fr}.hero-pic{margin-right:clamp(14px,2vw,24px)}}
+.strip{background:var(--c2);color:var(--c1)}
+.strip-in{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip p{padding:26px 20px 26px 0;font-size:.92rem;color:color-mix(in srgb,var(--c1) 78%,var(--c2))}
+.strip p+p{padding-left:20px;border-left:1px solid color-mix(in srgb,var(--c1) 18%,var(--c2))}
+.strip b{display:block;font:400 1.7rem/1.1 var(--fd);color:var(--c1);margin-bottom:4px}
+@media (max-width:760px){.strip-in{grid-template-columns:1fr 1fr}.strip p:nth-child(3){padding-left:0;border-left:0}.strip p:nth-child(n+3){border-top:1px solid color-mix(in srgb,var(--c1) 18%,var(--c2))}}
+.lineup{padding:clamp(80px,10vw,136px) 0}
+.ln-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.ln-head p{max-width:36ch;color:var(--muted)}
+.tiles{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,24px)}
+.tiles img{width:100%;aspect-ratio:1;object-fit:cover}
+.tiles h3{font:400 1.2rem/1.2 var(--fd);margin-top:14px}
+.tiles p{font-size:.93rem;color:var(--muted);margin-top:4px}
+.lineup .note{margin-top:20px}
+@media (max-width:860px){.tiles{grid-template-columns:1fr 1fr}}
+.dozen{padding:clamp(80px,10vw,136px) 0;background:var(--surface);border-block:1px solid var(--line)}
+.dz-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,96px);align-items:center}
+.dz-copy>p{margin-top:14px;color:var(--muted);max-width:42ch}
+.picker{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.pk{display:flex;align-items:center;gap:12px;padding:8px;border:1px solid var(--line-strong);background:var(--c1);color:var(--c2);font:600 .95rem var(--fb);text-align:left;cursor:pointer;transition:border-color 160ms ease,transform 120ms cubic-bezier(.23,1,.32,1)}
+.pk:active{transform:scale(.98)}
+@media (hover:hover){.pk:hover{border-color:var(--c2)}}
+.pk img{width:52px;height:52px;object-fit:cover;flex:none}
+.pk span{display:block;font-weight:400;color:var(--muted);font-size:.88rem}
+.dz-tot{margin-top:18px;font-weight:600;font-variant-numeric:tabular-nums}
+.box{background:var(--c3);padding:clamp(14px,2vw,22px);box-shadow:0 30px 60px -34px color-mix(in srgb,var(--c2) 70%,transparent)}
+.box-lid{color:var(--c1);font:400 1.05rem var(--fd);padding:2px 2px 14px}
+.carton{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:color-mix(in srgb,var(--c2) 22%,var(--c3));padding:6px}
+.cell{aspect-ratio:1;background:var(--c1);border:0;padding:0;display:block}
+button.cell{cursor:pointer;animation:drop 240ms cubic-bezier(.23,1,.32,1)}
+.cell img{width:100%;height:100%;object-fit:cover;display:block}
+@keyframes drop{from{transform:scale(.9);opacity:0}}
+@media (max-width:860px){.dz-in{grid-template-columns:1fr}}
+@media (max-width:420px){.picker{grid-template-columns:1fr}}
+.shops{padding:clamp(80px,10vw,136px) 0}
+.sh-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:36px}
+.shop{border-top:2px solid var(--c2);padding-top:22px}
+.shop h3{font:400 1.6rem/1.1 var(--fd)}
+.shop .a{font-size:1.15rem;font-weight:500;margin:14px 0 10px}
+.shop p{max-width:42ch}.shop p+p{color:var(--muted)}
+.links{display:flex;gap:22px;margin-top:16px}.links a{font-weight:600;color:var(--c2)!important;text-underline-offset:.3em}
+@media (max-width:700px){.sh-grid{grid-template-columns:1fr}}
+.late{background:var(--c2);color:var(--c1)}
+.lt-in{display:grid;grid-template-columns:1.1fr 1fr;align-items:stretch}
+.late img{width:100%;height:100%;min-height:380px;object-fit:cover}
+.lt-copy{padding:clamp(48px,7vw,104px) clamp(24px,6vw,96px);align-self:center}
+.lt-copy h2{font-size:clamp(2rem,4vw,3.4rem);max-width:11ch}
+.lt-copy p{margin-top:18px;max-width:40ch;color:color-mix(in srgb,var(--c1) 82%,var(--c2));line-height:1.7}
+@media (max-width:820px){.lt-in{grid-template-columns:1fr}.late img{min-height:0;aspect-ratio:3/2}}
+.story{padding:clamp(80px,10vw,136px) 0}
+.st-in{display:grid;grid-template-columns:auto 1fr 1fr;gap:clamp(28px,4vw,64px);align-items:center}
+.yr{font:400 clamp(4rem,9vw,8rem)/.9 var(--fd);color:var(--c3)}
+.st-in p:not(.yr){margin-top:16px;max-width:42ch;line-height:1.7}
+.st-in img{width:100%;aspect-ratio:1;object-fit:cover}
+@media (max-width:980px){.st-in{grid-template-columns:1fr 1fr}.yr{grid-column:1/-1}}
+@media (max-width:640px){.st-in{grid-template-columns:1fr}}
+.hours-s{padding:0 0 clamp(80px,10vw,136px);--today:var(--c3)}
+.hr-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,112px);border-top:2px solid var(--c2);padding-top:40px}
+.hr-in .note{margin-top:12px;max-width:34ch}
+@media (max-width:760px){.hr-in{grid-template-columns:1fr}}
+.faq{padding:0 0 clamp(80px,10vw,136px)}.faq h2{margin-bottom:20px}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 0;font:600 1.1rem var(--fb);display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--c3);font-size:1.3rem;line-height:1}details[open] summary::after{content:"\2212"}
+details p{padding-bottom:20px;color:var(--muted);max-width:60ch;line-height:1.7}
+.foot{background:var(--c2);color:color-mix(in srgb,var(--c1) 80%,var(--c2));padding:48px 0 104px}
+.foot-in{display:grid;gap:10px}.foot .mark{color:var(--c1)}.foot .sq{box-shadow:inset 0 0 0 5px var(--c3),inset 0 0 0 9px var(--c2)}
+.hf{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:28px;font-size:1rem;line-height:1.5}.hf a{text-decoration:none}.hf span+span::before{content:'';display:inline-block;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.55;vertical-align:middle;margin:0 18px 2px -18px}
+.hero{min-height:min(calc(100svh - 100px),880px);display:grid;align-content:center}.hero h1{max-width:13ch;font-size:clamp(2.6rem,min(5vw,8.5svh),4.6rem)}</style>
+</head>
+<body class="s-square-donuts-bloomington">
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Website concept by <a href="https://builtbysahr.com" rel="noopener noreferrer">Built by SAHR</a> for Square Donuts. Not the shop's official site.</div>
+
+<header class="top"><div class="wrap top-in">
+  <a class="mark" href="#main"><span class="sq" aria-hidden="true"></span>Square Donuts</a>
+  <nav aria-label="Main"><a href="#lineup">Donuts</a><a href="#dozen">Build a dozen</a><a href="#shops">Shops</a></nav>
+  <div class="act"><button class="link-btn" type="button" data-account>Sign in</button><a class="btn btn-main btn-sm" href="#dozen">Order</a></div>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap hero-in">
+  <div class="hero-copy">
+    <h1>Square donuts, fresh every morning at 6.</h1>
+    <p class="lede">Light yeast donuts, cut square since 1967 so twelve fit in a box with no gaps. Build your dozen here and pick it up at either Bloomington shop.</p>
+    <p data-open>Open Tuesday to Sunday, 6 AM</p>
+    <div class="cta"><a class="btn btn-main" href="#dozen">Build a dozen for pickup</a><a class="btn btn-line" href="#shops">Find a shop</a></div>
+    <p class="hf"><span>1280 N College Ave, drive-thru</span><span>3878 W 3rd St</span></p>
+  </div>
+  <figure class="hero-pic"><img src="img/x-glazed-close.webp" alt="Glazed yeast donuts, close up, the glaze still glossy" width="1200" height="744" fetchpriority="high"></figure>
+</div></section>
+
+<section class="strip" aria-label="At a glance"><div class="wrap strip-in">
+  <p><b>1967</b>Square since Terre Haute</p><p><b>2</b>Shops in Bloomington</p><p><b>6 AM</b>Doors open, Tuesday to Sunday</p><p><b>12 to 4 AM</b>Late nights on College</p>
+</div></section>
+
+<section class="lineup" id="lineup" aria-labelledby="ln-h"><div class="wrap">
+  <div class="ln-head"><h2 id="ln-h">The lineup</h2><p>Same dough every morning. These four are the ones that go first.</p></div>
+  <ul class="tiles">
+    <li><img src="img/sq-real-glazed.webp" alt="Two glazed square donuts" width="634" height="421" loading="lazy" decoding="async"><h3>Glazed square</h3><p>The original. Thin glaze, soft middle.</p></li>
+    <li><img src="img/sq-real-choc.webp" alt="A chocolate iced square donut" width="633" height="420" loading="lazy" decoding="async"><h3>Chocolate iced</h3><p>Thick chocolate icing on the yeast square.</p></li>
+    <li><img src="img/sq-real-fritter.webp" alt="A large glazed fritter" width="634" height="420" loading="lazy" decoding="async"><h3>Glazed fritter</h3><p>Craggy, glazed, big enough to share.</p></li>
+    <li><img src="img/sq-real-powder.webp" alt="Two powdered square donuts on a red plate" width="633" height="381" loading="lazy" decoding="async"><h3>Powdered</h3><p>Light, dusted, messy in the car.</p></li>
+  </ul>
+  <p class="note">Donut photos from squaredonuts.com.</p>
+</div></section>
+
+<section class="dozen" id="dozen" aria-labelledby="dz-h"><div class="wrap dz-in">
+  <div class="dz-copy">
+    <h2 id="dz-h">Fill a box of twelve</h2>
+    <p>Tap a donut to drop it in. Tap one in the box to take it back out. Prices on this page are samples.</p>
+    <div class="picker" id="picker"></div>
+    <p class="dz-tot" id="dzTotal" aria-live="polite">0 of 12</p>
+    <div class="cta"><button class="btn btn-main" type="button" id="dzAdd" disabled>Add the dozen</button><button class="btn btn-line" type="button" id="dzFill">Fill the rest with glazed</button></div>
+  </div>
+  <div class="box"><p class="box-lid">Square Donuts &middot; one dozen</p><div class="carton" id="carton"></div></div>
+</div></section>
+
+<section class="shops" id="shops" aria-labelledby="sh-h"><div class="wrap">
+  <h2 id="sh-h">Two shops</h2>
+  <div class="sh-grid">
+    <article class="shop"><h3>17th &amp; College</h3><p class="a">1280 N College Ave<br>Bloomington, IN 47404</p><p>Dine in, carry out, walk-up window and drive-thru. Open again late at night.</p><p class="links"><a href="tel:+18123370100">812-337-0100</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Square+Donuts+1280+N+College+Ave+Bloomington+IN" rel="noopener noreferrer">Directions</a></p></article>
+    <article class="shop"><h3>West side</h3><p class="a">3878 W 3rd St<br>Bloomington, IN 47404</p><p>Carry-out only. Easy in, easy out on the way to work.</p><p class="links"><a href="tel:+18123332799">812-333-2799</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Square+Donuts+3878+W+3rd+St+Bloomington+IN" rel="noopener noreferrer">Directions</a></p></article>
+  </div>
+</div></section>
+
+<section class="late" aria-labelledby="lt-h"><div class="lt-in">
+  <figure><img src="img/sq-real-store.webp" alt="A Square Donuts shop lit up at night" width="633" height="421" loading="lazy" decoding="async"></figure>
+  <div class="lt-copy"><h2 id="lt-h">Midnight to 4 AM, on College</h2>
+  <p>The 17th &amp; College shop opens again late at night with a shorter menu. Delivery from the bakery runs through Uber Eats and DoorDash.</p></div>
+</div></section>
+
+<section class="story" aria-labelledby="st-h"><div class="wrap st-in">
+  <p class="yr" aria-hidden="true">1967</p>
+  <div><h2 id="st-h">Started square in Terre Haute</h2>
+  <p>Square Donuts began in Terre Haute in 1967 with one idea: cut the dough square. Bloomington got its first shop in 2006, and the donuts are still made the same way every morning.</p></div>
+  <figure><img src="img/x-box-assort.webp" alt="An open box of assorted glazed and chocolate donuts" width="900" height="558" loading="lazy" decoding="async"></figure>
+</div></section>
+
+<section class="hours-s" aria-labelledby="hr-h"><div class="wrap hr-in">
+  <div><h2 id="hr-h">Hours</h2><p class="note">Both shops. Closed Mondays. The College shop also opens from midnight to 4 AM.</p></div>
+  <div><table class="hours"><caption class="sr">Opening hours</caption><tbody><tr data-day="1" class=closed><th scope="row">Monday</th><td>Closed</td></tr><tr data-day="2"><th scope="row">Tuesday</th><td>6 AM to 2 PM</td></tr><tr data-day="3"><th scope="row">Wednesday</th><td>6 AM to 2 PM</td></tr><tr data-day="4"><th scope="row">Thursday</th><td>6 AM to 2 PM</td></tr><tr data-day="5"><th scope="row">Friday</th><td>6 AM to 2 PM</td></tr><tr data-day="6"><th scope="row">Saturday</th><td>6 AM to 2 PM</td></tr><tr data-day="0"><th scope="row">Sunday</th><td>6 AM to 2 PM</td></tr></tbody></table></div>
+</div></section>
+
+<section class="faq" aria-labelledby="fq-h"><div class="wrap">
+  <h2 id="fq-h">Quick ones</h2>
+  <details><summary>Do you deliver?</summary><p>Bakery items deliver through Uber Eats and DoorDash from the College Avenue shop.</p></details>
+  <details><summary>Feeding the office?</summary><p>Build dozens here, pick a time, and they'll be boxed and ready from 6 AM.</p></details>
+  <details><summary>What's on the late-night menu?</summary><p>A shorter list than daytime. The full late-night menu is posted at the College shop.</p></details>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap foot-in">
+<p class="mark"><span class="sq" aria-hidden="true"></span>Square Donuts</p>
+<p>1280 N College Ave &middot; 3878 W 3rd St &middot; Bloomington, Indiana</p>
+<p class="privacy">No tracking cookies, nothing loaded from other sites. Donut and shop photos are Square Donuts' own, from squaredonuts.com; the rest are licensed Pexels stock. Concept by <a href="https://builtbysahr.com" rel="noopener noreferrer">Built by SAHR</a>.</p>
+</div></footer>
+<button class="btn btn-main boxbtn" id="boxBtn" type="button" data-open-box>Your box (<span data-count>0</span>)</button>
+<dialog id="boxDlg" aria-labelledby="boxTitle"><div class="dlg" id="boxView">
+<div class="dlg-top"><h2 id="boxTitle">Your box</h2><button class="x" type="button" data-close aria-label="Close">&times;</button></div>
+<ul class="lines" id="lines"></ul><div class="total"><span>Total</span><span id="total">$0.00</span></div>
+<form id="checkout"><div class="two"><label>Pickup day<select id="pDay" required></select></label><label>Time<select id="pTime" required></select></label></div>
+<label>Name<input id="pName" autocomplete="name" maxlength="60" required></label><label>Phone<input id="pPhone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" pattern="[0-9 ()+.-]{7,20}" required></label>
+<label>Notes for the kitchen<textarea id="pNote" rows="2" maxlength="200"></textarea></label>
+<p class="note">This is a design preview. Nothing is sent and nobody is charged. On the live site this order would go straight to the shop.</p>
+<button class="btn btn-main" type="submit" id="placeBtn">Place pickup order</button></form></div>
+<div class="dlg ok" id="okView" hidden><div class="dlg-top" style="width:100%"><span></span><button class="x" type="button" data-close aria-label="Close">&times;</button></div>
+<p>Order received (preview)</p><p class="ok-num" id="okNum"></p><p id="okText"></p><p class="note">You'd pay at the counter. Nothing was actually sent.</p>
+<button class="btn btn-main" type="button" data-close>Done</button></div></dialog>
+<dialog id="acctDlg" aria-labelledby="acctTitle"><div class="dlg" id="loginView">
+<div class="dlg-top"><h2 id="acctTitle">Sign in</h2><button class="x" type="button" data-close aria-label="Close">&times;</button></div>
+<p>Save your usual order, reorder in two taps, and earn a free treat every tenth order.</p>
+<button class="btn btn-main" type="button" id="demoLogin">Look around the demo account</button>
+<p class="note">Accounts aren't live in this preview. The demo account shows how saved orders and rewards would work.</p></div>
+<div class="dlg" id="acctView" hidden><div class="dlg-top"><h2>Welcome back</h2><button class="x" type="button" data-close aria-label="Close">&times;</button></div>
+<p class="note">Demo account with sample orders.</p>
+<div><b>Rewards</b><p class="note">3 of 10 orders. Seven more and the next one's on the house.</p><div class="punch" role="img" aria-label="3 of 10 stamps"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div><b>Recent orders</b><ul class="past"><li><span>Two mixed dozens</span><button class="link-btn" type="button" data-reorder="glazed:6,choc:6">Order again</button></li><li><span>Glazed squares</span></li></ul></div>
+<button class="btn btn-line" type="button" id="logout">Sign out</button></div></dialog>
+<script>window.CFG={"key": "square", "box": "box", "days": {"2": [6, 14], "3": [6, 14], "4": [6, 14], "5": [6, 14], "6": [6, 14], "0": [6, 14]}, "closedText": "Closed now \u00b7 open Tuesday to Sunday from 6 AM", "items": [{"id": "glazed", "n": "Glazed square", "d": "The original.", "p": 1.5, "img": "img/sq-real-glazed.webp"}, {"id": "choc", "n": "Chocolate iced square", "d": "Thick chocolate icing on the yeast square.", "p": 1.75, "img": "img/sq-real-choc.webp"}, {"id": "fritter", "n": "Glazed fritter", "d": "Craggy, glazed, big.", "p": 2.75, "img": "img/sq-real-fritter.webp"}, {"id": "powder", "n": "Powdered square", "d": "Light, dusted, messy in the car.", "p": 1.75, "img": "img/sq-real-powder.webp"}]};</script>
+<script>
+window.renderShop = S => {
+  const P = S.C.items.filter(x => !x.id.startsWith('dz-')); let box = [];
+  const pk = document.getElementById('picker'), cart = document.getElementById('carton'), tot = document.getElementById('dzTotal'), add = document.getElementById('dzAdd');
+  pk.innerHTML = P.map((x,i) => `<button type="button" class="pk" data-p="${i}"><img src="${x.img}" alt="" width="52" height="52"><div>${S.esc(x.n)}<span>${S.money(x.p)}</span></div></button>`).join('');
+  const draw = () => {
+    cart.innerHTML = Array.from({length:12}, (_,i) => box[i] != null ? `<button type="button" class="cell" data-rm="${i}" aria-label="Remove ${S.esc(P[box[i]].n)}"><img src="${P[box[i]].img}" alt=""></button>` : `<span class="cell"></span>`).join('');
+    const sum = box.reduce((a,i) => a + P[i].p, 0);
+    tot.textContent = `${box.length} of 12 \u00b7 ${S.money(sum)}`; add.disabled = box.length !== 12;
+  };
+  pk.addEventListener('click', e => { const b = e.target.closest('.pk'); if (!b || box.length >= 12) return; box.push(+b.dataset.p); draw(); });
+  cart.addEventListener('click', e => { const b = e.target.closest('[data-rm]'); if (!b) return; box.splice(+b.dataset.rm, 1); draw(); });
+  document.getElementById('dzFill').addEventListener('click', () => { while (box.length < 12) box.push(0); draw(); });
+  add.addEventListener('click', () => {
+    const c = {}; box.forEach(i => c[P[i].n] = (c[P[i].n] || 0) + 1);
+    const sum = box.reduce((a,i) => a + P[i].p, 0);
+    S.addCustom({id:'dz-' + box.join(''), n:'Mixed dozen', d:Object.entries(c).map(([k,v]) => `${v} ${k.toLowerCase()}`).join(', '), p:sum, img:'img/sq-real-glazed.webp'});
+    box = []; draw(); add.textContent = 'Added. Another dozen?'; setTimeout(() => add.textContent = 'Add the dozen', 1500);
+  });
+  draw();
+};
+</script>
+<script>/* Shared engine for the bakery concepts: open-now, cart, pickup checkout, demo account.
+   Nothing here talks to a server. Orders and sign-ins are simulated and say so. */
+(() => {
+  const C = window.CFG, $ = id => document.getElementById(id), DAY = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const money = n => '$' + n.toFixed(2);
+  const fmt = h => { const H = Math.floor(h) % 24, m = Math.round((h % 1) * 60); return `${(H % 12) || 12}${m ? ':' + String(m).padStart(2, '0') : ''} ${H < 12 ? 'AM' : 'PM'}`; };
+  document.documentElement.classList.add('js');
+
+  /* open now */
+  const now = new Date(), dow = now.getDay(), hr = now.getHours() + now.getMinutes() / 60;
+  const openAt = (d, h) => { const t = C.days[d]; return t && h >= t[0] && h < t[1]; };
+  const yd = (dow + 6) % 7, yt = C.days[yd];
+  let status;
+  if (openAt(dow, hr)) status = `Open now, until ${fmt(C.days[dow][1])}`;
+  else if (yt && yt[1] > 24 && hr < yt[1] - 24) status = `Open now, until ${fmt(yt[1])}`;
+  else status = C.closedText;
+  const isOpen = status.startsWith('Open');
+  document.querySelectorAll('[data-open]').forEach(el => { el.textContent = status; el.classList.toggle('is-open', isOpen); });
+  document.querySelectorAll('.hours tr').forEach(tr => { if (+tr.dataset.day === dow) tr.classList.add('today'); });
+
+  /* reveal, one gentle rise, off for reduced motion */
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.rise').forEach(el => io.observe(el));
+  } else document.querySelectorAll('.rise').forEach(el => el.classList.add('in'));
+
+  /* cart */
+  const KEY = 'concept-cart-' + C.key;
+  let cart = {};
+  try { const raw = JSON.parse(localStorage.getItem(KEY) || '{}'); if (raw && typeof raw === 'object') for (const [id, q] of Object.entries(raw)) { const n = Math.floor(Number(q)); if (C.items.some(x => x.id === id) && n > 0 && n < 100) cart[id] = n; } } catch (e) { cart = {}; }
+  const items = () => Object.entries(cart).filter(([, q]) => q > 0).map(([id, q]) => ({ ...C.items.find(x => x.id === id), q })).filter(x => x.n);
+  const count = () => items().reduce((a, x) => a + x.q, 0);
+  const total = () => items().reduce((a, x) => a + x.q * x.p, 0);
+  const subs = [];
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) {} subs.forEach(f => f()); };
+  const api = {
+    C, esc, money, items, count, total,
+    get: id => cart[id] || 0,
+    add: (id, q = 1) => { cart[id] = Math.min(99, Math.max(0, (cart[id] || 0) + q)); save(); },
+    set: (id, q) => { cart[id] = Math.min(99, Math.max(0, Math.floor(Number(q)) || 0)); save(); },
+    addCustom: (item) => { if (!C.items.find(x => x.id === item.id)) C.items.push(item); cart[item.id] = (cart[item.id] || 0) + 1; save(); },
+    onChange: f => subs.push(f),
+    open: () => openBox()
+  };
+  window.SHOP = api;
+
+  const countEls = () => document.querySelectorAll('[data-count]').forEach(el => { el.textContent = count(); });
+  const boxBtn = $('boxBtn');
+  subs.push(() => { countEls(); if (boxBtn) boxBtn.classList.toggle('show', count() > 0); if (dlg.open) drawLines(); });
+
+  /* checkout */
+  const dlg = $('boxDlg');
+  const drawLines = () => {
+    const xs = items();
+    $('lines').innerHTML = xs.length ? xs.map(x => `<li>${x.img ? `<img src="${x.img}" alt="" width="56" height="56" loading="lazy">` : `<span class="noimg" aria-hidden="true">${esc(x.n[0])}</span>`}<div><b>${esc(x.n)}</b><span>${money(x.p)} each</span></div>
+      <span class="qty"><button type="button" data-dec="${x.id}" aria-label="One less ${esc(x.n)}">&minus;</button><output>${x.q}</output><button type="button" data-inc="${x.id}" aria-label="One more ${esc(x.n)}">+</button></span></li>`).join('')
+      : `<li class="empty">Nothing in your ${esc(C.box)} yet.</li>`;
+    $('total').textContent = money(total());
+    $('placeBtn').disabled = !xs.length;
+  };
+  const fillDays = () => {
+    const sel = $('pDay'); sel.innerHTML = '';
+    for (let i = 0; i < 8 && sel.options.length < 5; i++) {
+      const d = new Date(now); d.setDate(now.getDate() + i); const t = C.days[d.getDay()];
+      if (!t) continue;
+      if (i === 0 && hr > Math.min(t[1], 24) - 0.75) continue;
+      const label = i === 0 ? 'Today' : i === 1 ? 'Tomorrow' : DAY[d.getDay()];
+      sel.add(new Option(`${label}, ${d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}`, `${i}|${d.getDay()}|${label}`));
+    }
+    fillTimes();
+  };
+  const fillTimes = () => {
+    const [i, d] = $('pDay').value.split('|').map(Number), t = C.days[d], sel = $('pTime'); sel.innerHTML = '';
+    if (!t) return;
+    let start = t[0] + 0.25; if (i === 0) start = Math.max(start, Math.ceil((hr + 0.5) * 4) / 4);
+    for (let h = start; h <= Math.min(t[1], 24) - 0.25 && sel.options.length < 40; h += 0.25) sel.add(new Option(fmt(h), fmt(h)));
+  };
+  const openBox = () => {
+    $('boxView').hidden = false; $('okView').hidden = true; drawLines(); fillDays();
+    if (C.locations && $('pLoc')) { $('pLoc').innerHTML = C.locations.filter(l => !l.closed).map(l => `<option>${esc(l.name)}</option>`).join(''); }
+    dlg.showModal();
+  };
+  document.addEventListener('click', e => {
+    const t = e.target.closest('button,a'); if (!t) return;
+    if (t.dataset.inc) api.add(t.dataset.inc, 1);
+    else if (t.dataset.dec) api.add(t.dataset.dec, -1);
+    else if (t.matches('[data-open-box]')) { e.preventDefault(); openBox(); }
+    else if (t.matches('[data-close]')) t.closest('dialog').close();
+    else if (t.dataset.reorder) { t.dataset.reorder.split(',').forEach(p => { const [id, q] = p.split(':'); api.add(id, +q); }); $('acctDlg').close(); openBox(); }
+  });
+  $('pDay').addEventListener('change', fillTimes);
+  $('checkout').addEventListener('submit', e => {
+    e.preventDefault();
+    if (!items().length) return;
+    const [, , label] = $('pDay').value.split('|');
+    const where = C.locations && $('pLoc') ? ` at ${$('pLoc').value}` : '';
+    $('okNum').textContent = '#' + (1000 + Math.floor(Math.random() * 9000));
+    $('okText').textContent = `Thanks, ${$('pName').value.trim().split(' ')[0]}. Your order would be ready ${label.toLowerCase() === 'today' || label.toLowerCase() === 'tomorrow' ? label.toLowerCase() : 'on ' + label} at ${$('pTime').value}${where}.`;
+    cart = {}; save(); $('boxView').hidden = true; $('okView').hidden = false;
+  });
+  [dlg, $('acctDlg')].forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
+
+  /* demo account */
+  const acct = $('acctDlg');
+  const showAcct = on => { $('loginView').hidden = on; $('acctView').hidden = !on; };
+  document.querySelectorAll('[data-account]').forEach(b => b.addEventListener('click', () => { showAcct(sessionStorage.getItem(KEY + '-demo') === '1'); acct.showModal(); }));
+  $('demoLogin').addEventListener('click', () => { try { sessionStorage.setItem(KEY + '-demo', '1'); } catch (e) {} showAcct(true); });
+  
+  $('logout').addEventListener('click', () => { try { sessionStorage.removeItem(KEY + '-demo'); } catch (e) {} showAcct(false); });
+
+  /* per-site order interface */
+  if (window.renderShop) window.renderShop(api);
+  save();
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#pName,#pPhone,#pNote').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

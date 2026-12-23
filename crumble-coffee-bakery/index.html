@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; img-src 'self' data: blob:; font-src 'self' data:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crumble Coffee &amp; Bakery · Three cafes in Bloomington</title>
+<meta name="description" content="Locally roasted coffee and pastries made in-house at Renwick, Downtown and Campus in Bloomington. Order ahead, special orders, holiday hours. A website concept by Built by SAHR.">
+<meta name="claude:search" content="Website concept for Crumble Coffee and Bakery, three cafes in Bloomington, Indiana. Kraft and olive-wood palette, interactive cafe picker with real holiday hours, December drink special, menu, order-ahead cards, special orders with two days notice, owner quote and demo sign-in.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#2A1D14">
+<meta property="og:type" content="website"><meta property="og:image" content="img/cr-cheers.webp"><meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="Crumble Coffee &amp; Bakery · Three cafes in Bloomington"><meta property="og:description" content="Locally roasted coffee and pastries made in-house at Renwick, Downtown and Campus in Bloomington. Order ahead, special orders, holiday hours. A website concept by Built by SAHR.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Bakery", "name": "Crumble Coffee & Bakery", "servesCuisine": "Coffee and bakery", "address": {"@type": "PostalAddress", "streetAddress": "532 N College Ave", "addressLocality": "Bloomington", "addressRegion": "IN", "postalCode": "47404", "addressCountry": "US"}, "telephone": "+1-812-287-8056", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "07:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "07:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "07:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "07:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "07:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "17:00"}]}</script>
+<style>@font-face{font-family:'Libre Caslon Text';src:url(fonts/libre-caslon-text-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Work Sans';src:url(fonts/work-sans-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Work Sans';src:url(fonts/work-sans-latin-500-normal.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Work Sans';src:url(fonts/work-sans-latin-600-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--fb);overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+h1,h2,h3{margin:0;font-family:var(--fd);text-wrap:balance}
+p,ul,ol,figure{margin:0}
+::selection{background:var(--accent);color:var(--on-accent)}
+:focus-visible{outline:2px solid var(--focus,var(--accent));outline-offset:3px;border-radius:4px}
+.wrap{width:min(var(--max,1200px),100% - 2*var(--gut,clamp(20px,4vw,48px)));margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:99;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:6px}
+.skip:focus{top:12px}
+.concept{font:500 .82rem/1.4 var(--fb);text-align:center;padding:8px 16px;background:var(--concept-bg,var(--ink));color:var(--concept-ink,var(--bg))}
+.concept a{font-weight:700}
+
+/* three-color tokens: every site sets --c1 (dominant) --c2 (secondary) --c3 (accent); the rest are mixes */
+:root{--bg:var(--c1);--ink:var(--c2);--accent:var(--c3);--muted:color-mix(in srgb,var(--c2) 76%,var(--c1));--line:color-mix(in srgb,var(--c2) 15%,var(--c1));--line-strong:color-mix(in srgb,var(--c2) 42%,var(--c1));--surface:color-mix(in srgb,var(--c2) 5%,var(--c1));--field:color-mix(in srgb,var(--c1) 70%,#fff 0%);--concept-bg:var(--c2);--concept-ink:var(--c1)}
+/* buttons */
+.btn{--h:54px;display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:var(--h);padding:0 1.9em;border:0;border-radius:var(--radius,2px);font:600 .98rem/1 var(--fb);letter-spacing:var(--btn-track,0);text-transform:var(--btn-case,none);text-decoration:none;cursor:pointer;white-space:nowrap;
+  transition:transform 160ms cubic-bezier(.23,1,.32,1),background-color 200ms ease,color 200ms ease;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.98);transition-duration:100ms}
+.btn-main{background:var(--accent);color:var(--on-accent)}
+@media (hover:hover) and (pointer:fine){.btn-main:hover{background:color-mix(in srgb,var(--accent) 84%,var(--c2))}}
+.btn-line{--h:auto;min-height:44px;padding:0 2px;background:none;color:inherit;border-bottom:1.5px solid currentColor;border-radius:0}
+@media (hover:hover) and (pointer:fine){.btn-line:hover{color:var(--accent);border-color:var(--accent)}}
+.btn-sm{--h:42px;padding:0 1.2em;font-size:.9rem}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.link-btn{background:none;border:0;padding:8px 2px;font:500 .95rem var(--fb);color:inherit;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em}
+
+/* status pill */
+[data-open]{display:inline-flex;align-items:center;gap:.55em;font-weight:500}
+[data-open]::before{content:"";width:.55em;height:.55em;border-radius:50%;background:var(--muted);flex:none}
+[data-open].is-open::before{background:var(--accent)}
+
+/* hours */
+.hours{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.hours th,.hours td{padding:12px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:500}
+.hours td{text-align:right}
+.hours tr.closed td{color:var(--muted)}
+.hours tr.today th,.hours tr.today td{font-weight:700;color:var(--today,var(--ink))}
+
+/* reveal */
+.js .rise{opacity:0;transform:translateY(16px);transition:opacity 700ms cubic-bezier(.23,1,.32,1),transform 700ms cubic-bezier(.23,1,.32,1)}
+.js .rise.in{opacity:1;transform:none}
+
+/* floating box button */
+.boxbtn{position:fixed;right:20px;bottom:20px;z-index:40;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity 200ms ease,transform 200ms cubic-bezier(.23,1,.32,1)}
+.boxbtn.show{opacity:1;transform:none;pointer-events:auto}
+
+/* dialogs */
+dialog{width:min(540px,calc(100% - 24px));max-height:calc(100dvh - 24px);border:0;padding:0;border-radius:var(--dlg-radius,18px);background:var(--surface,var(--bg));color:var(--ink);box-shadow:0 30px 80px -24px color-mix(in srgb,var(--c2) 55%,transparent)}
+dialog::backdrop{background:color-mix(in srgb,var(--c2) 60%,transparent)}
+dialog[open]{animation:dlg 240ms cubic-bezier(.23,1,.32,1)}
+@keyframes dlg{from{opacity:0;transform:scale(.96)}}
+.dlg{padding:clamp(22px,4vw,32px);display:grid;gap:16px}
+.dlg-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.dlg h2{font-size:1.7rem;line-height:1.1}
+.x{width:44px;height:44px;border-radius:var(--radius,2px);border:1px solid var(--line);background:transparent;color:inherit;font:400 1.4rem/1 var(--fb);cursor:pointer}
+.note{font-size:.9rem;line-height:1.5;color:var(--muted)}
+.lines{list-style:none;padding:0;display:grid;gap:10px}
+.lines li{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center}
+.lines li.empty{display:block;color:var(--muted)}
+.lines .noimg{width:56px;height:56px;border-radius:10px;display:grid;place-items:center;background:var(--line);font:700 1.3rem var(--fd)}
+.lines img{width:56px;height:56px;object-fit:cover;border-radius:10px}
+.lines b{display:block;font-weight:600;line-height:1.25}.lines span{font-size:.88rem;color:var(--muted)}
+.total{display:flex;justify-content:space-between;font-weight:700;font-size:1.15rem;padding-top:12px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line-strong);border-radius:var(--radius,2px)}
+.qty button{width:40px;height:40px;border:0;background:none;color:inherit;font:500 1.2rem/1 var(--fb);cursor:pointer;border-radius:999px}
+.qty output{min-width:22px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:.92rem}
+input,select,textarea{font:400 16px/1.4 var(--fb);color:var(--ink);background:transparent;border:1.5px solid var(--line-strong,var(--line));border-radius:10px;padding:12px 14px;width:100%}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--focus,var(--accent));outline-offset:1px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:460px){.two{grid-template-columns:1fr}}
+.dlg .btn{width:100%}
+.ok{text-align:center;justify-items:center}
+.ok-num{font:700 2.4rem/1 var(--fd)}
+.punch{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:8px}
+.punch i{aspect-ratio:1;border-radius:50%;border:1.5px dashed var(--muted)}
+.punch i.on{border:0;background:var(--accent)}
+.past{list-style:none;padding:0;display:grid;gap:8px;margin-top:8px}
+.past li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+
+/* footer privacy */
+.privacy{font-size:.85rem;line-height:1.5;opacity:.85}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rise{opacity:1;transform:none}}
+[hidden]{display:none!important}
+@media (max-width:380px){.top .btn-sm{--h:40px;padding:0 .8em;font-size:.86rem}.top .link-btn{font-size:.9rem}.top .act,.top .top-act,.top .nr{gap:8px!important}}
+.top .link-btn,.top .btn{white-space:nowrap}
+.top .mark{white-space:nowrap}
+@media (max-width:400px){.top .mark{font-size:1.25rem}.top .mark span,.top .mark small{display:none}}
+@media (max-width:380px){.top-in{gap:12px}.act{gap:12px!important}.top .mark{font-size:1.2rem!important}}
+@media (max-width:400px){.top .btn-sm{padding:0 .85em!important;letter-spacing:.04em!important}.top .link-btn{font-size:.86rem}.top .mark{font-size:1.1rem!important}}
+@media (max-width:340px){.top .mark{font-size:1rem!important}.top .link-btn{font-size:.8rem}}
+
+blockquote{hanging-punctuation:first}
+.hf{display:grid!important;gap:4px!important;margin-top:28px}.hf span+span::before{display:none!important}
+
+
+:root{--c1:#EEDFC6;--c2:#2A1D14;--c3:#6B4A1C;--on-accent:#EEDFC6;--accent-deep:var(--c3);--fd:'Libre Caslon Text',Georgia,serif;--fb:'Work Sans',system-ui,sans-serif;--radius:2px;--concept-bg:var(--c2);--concept-ink:var(--c1)}
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--c1) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:70px}
+.mark{display:flex;align-items:baseline;gap:10px;font:400 1.9rem/1 var(--fd);letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+.mark span{font:500 .78rem var(--fb);color:var(--muted)}
+.top nav{display:flex;gap:28px;font-weight:500}.top nav a{text-decoration:none}
+.act{display:flex;align-items:center;gap:12px}
+@media (max-width:820px){.top nav{display:none}}
+@media (max-width:420px){.mark span{display:none}}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+h2{font-weight:400;font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;letter-spacing:-.02em}
+.cafes{padding:clamp(56px,8vw,104px) 0}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px}
+.tabs button{text-align:left;padding:18px 20px;border-radius:var(--radius);border:1.5px solid var(--line-strong);background:transparent;color:var(--ink);font:400 1.5rem/1.1 var(--fd);cursor:pointer;transition:background-color 180ms ease,border-color 180ms ease,color 180ms ease}
+.tabs button span{display:block;font:500 .88rem var(--fb);color:var(--muted);margin-top:6px}
+.tabs button[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.tabs button[aria-selected="true"] span{color:var(--line-strong)}
+.panel{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:18px;padding:clamp(24px,3vw,36px);background:var(--surface);border-radius:var(--radius);border:1px solid var(--line)}
+.pl-area,.pl-lbl{font-size:.9rem;font-weight:600;color:var(--muted)}
+.pl-addr{font:400 1.5rem/1.2 var(--fd);margin:8px 0 6px}
+.pl-hours .hours th,.pl-hours .hours td{padding:8px 0;font-size:.95rem}
+.pl-note p:last-child{margin-top:8px}
+.panel.closed .pl-note{background:var(--c1);border-radius:var(--radius);padding:16px}
+@media (max-width:900px){.panel{grid-template-columns:1fr 1fr}.pl-note{grid-column:1/-1}}
+@media (max-width:640px){.tabs{grid-template-columns:1fr}.panel{grid-template-columns:1fr}}
+.special-drink{background:color-mix(in srgb,var(--c3) 30%,var(--c1));padding:clamp(48px,7vw,88px) 0}
+.sd-in{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:clamp(24px,5vw,72px);align-items:baseline}
+.sd-month{grid-row:span 2;font:400 1.1rem var(--fd);color:var(--ink);border-top:2px solid var(--ink);padding-top:10px}
+.sd-in p:last-child{margin-top:10px;max-width:52ch;font-size:1.1rem}
+@media (max-width:640px){.sd-in{grid-template-columns:1fr}.sd-month{grid-row:auto;margin-bottom:12px}}
+.menu{padding:clamp(64px,9vw,120px) 0}
+.mn-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.mn-pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:28px}
+.cols h3{font:400 1.3rem var(--fd);padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.cols ul{list-style:none;padding:0}
+.cols li{padding:10px 0;border-bottom:1px solid var(--line)}
+@media (max-width:820px){.mn-in{grid-template-columns:1fr}.mn-pic img{aspect-ratio:4/3}}
+@media (max-width:480px){.cols{grid-template-columns:1fr}}
+.order{padding:clamp(56px,8vw,104px) 0;background:var(--surface);border-block:1px solid var(--line)}
+.od-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.od-head p{max-width:40ch;color:var(--muted);font-size:.95rem}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,5vw,72px);border-top:1px solid var(--c2)}
+.cd{border-bottom:1px solid var(--line-strong)}
+.cd-b{display:grid;grid-template-columns:1fr auto;column-gap:20px;align-items:center;padding:22px 0}
+.cd h3{font:400 1.45rem/1.15 var(--fd)}
+.cd p{color:var(--muted);font-size:.95rem;grid-column:1;margin-top:4px}
+.cd-row{grid-column:2;grid-row:1/span 2;display:flex;align-items:center;gap:18px}
+.cd-row b{font-variant-numeric:tabular-nums;font-weight:500}
+@media (max-width:760px){.cards{grid-template-columns:1fr}}
+.special{padding:clamp(64px,9vw,120px) 0}
+.sp-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.sp-in img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.sp-in p{margin-top:14px;max-width:46ch}
+.sp-in .btn{margin-top:22px}
+@media (max-width:820px){.sp-in{grid-template-columns:1fr}}
+.story{background:var(--ink);color:var(--c1);padding:clamp(64px,9vw,120px) 0}
+.sy-in{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(32px,6vw,96px);align-items:end}
+blockquote{margin:0;font:400 clamp(1.8rem,3.6vw,3rem)/1.3 var(--fd);letter-spacing:-.02em}
+.sy-in p{max-width:42ch;color:var(--line-strong)}
+@media (max-width:760px){.sy-in{grid-template-columns:1fr}}
+.faq{padding:clamp(56px,8vw,104px) 0}
+.faq h2{margin-bottom:16px}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:18px 0;font:400 1.25rem var(--fd);display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--fb);color:var(--c3)}details[open] summary::after{content:"\2212"}
+details p{padding-bottom:18px;color:var(--muted);max-width:60ch}
+.foot{border-top:1px solid var(--line);padding:40px 0 96px}.foot-in{display:grid;gap:8px}
+
+.hero{position:relative;isolation:isolate;display:grid;align-items:end;min-height:min(calc(100svh - 100px),920px);color:var(--c1);--accent:var(--c1);--on-accent:var(--c2)}
+.hero-pic{position:absolute;inset:0;z-index:-2}.hero-pic img{width:100%;height:100%;object-fit:cover}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,color-mix(in srgb,var(--c2) 94%,transparent) 0%,color-mix(in srgb,var(--c2) 86%,transparent) 18%,color-mix(in srgb,var(--c2) 70%,transparent) 34%,color-mix(in srgb,var(--c2) 46%,transparent) 50%,color-mix(in srgb,var(--c2) 22%,transparent) 66%,color-mix(in srgb,var(--c2) 6%,transparent) 82%,transparent 100%)}
+.hero-in{padding-block:clamp(120px,22svh,240px) clamp(44px,7vw,96px)}
+.hero h1{font-size:clamp(2.7rem,min(6vw,10svh),5.8rem);line-height:.98;letter-spacing:-.02em;max-width:13ch;text-wrap:balance}
+.hero .sub{margin-top:20px;font-size:clamp(1.05rem,1.3vw,1.22rem);line-height:1.6;max-width:44ch;color:color-mix(in srgb,var(--c1) 88%,var(--c2))}
+.hero .cta{margin-top:30px}
+.hero .hf{color:color-mix(in srgb,var(--c1) 82%,var(--c2))}
+.hero [data-open]{color:var(--c1)}
+.hero-in{text-align:center;display:flex;flex-direction:column;align-items:center}.hero h1{max-width:16ch}.hero .cta,.hero .hf{justify-content:center}
+.hero::before{background:linear-gradient(to top,color-mix(in srgb,var(--c2) 90%,transparent),color-mix(in srgb,var(--c2) 62%,transparent) 45%,color-mix(in srgb,var(--c2) 38%,transparent))}
+.hf{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:28px;font-size:1rem;line-height:1.5}.hf a{text-decoration:none}.hf span+span::before{content:'';display:inline-block;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.55;vertical-align:middle;margin:0 18px 2px -18px}
+.hero h1{font-weight:400;font-size:clamp(2.4rem,min(5vw,8.5svh),4.6rem);line-height:1.04}.hero .hf{display:flex!important;flex-wrap:wrap;gap:4px 28px!important;justify-content:center}
+</style>
+</head>
+<body class="s-crumble-coffee-bakery">
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Website concept by <a href="https://builtbysahr.com" rel="noopener noreferrer">Built by SAHR</a> for Crumble Coffee &amp; Bakery. Not the shop's official site.</div>
+
+<header class="top"><div class="wrap top-in">
+  <a class="mark" href="#main">crumble<span>coffee &amp; bakery</span></a>
+  <nav aria-label="Main"><a href="#cafes">Cafes</a><a href="#menu">Menu</a><a href="#special">Special orders</a></nav>
+  <div class="act"><button class="link-btn" type="button" data-account>Sign in</button><a class="btn btn-main btn-sm" href="#order">Order ahead</a></div>
+</div></header>
+<main id="main">
+<section class="hero">
+  <figure class="hero-pic"><img src="img/cr-cheers.webp" alt="Two lattes with leaf latte art raised over a cafe table with a pastry" width="1212" height="749" fetchpriority="high"></figure>
+  <div class="wrap hero-in">
+    <h1>Coffee and pastry from our own kitchen, at three Bloomington cafes.</h1>
+    <p class="sub">Quarrymen coffee roasted in town and pastry baked fresh every morning since 2013. Order ahead and it's waiting at the counter.</p>
+    <div class="cta"><a class="btn btn-main" href="#order">Order ahead for pickup</a><a class="btn btn-line" href="#cafes">Find your cafe</a></div>
+    <p class="hf"><span>Renwick</span><span>Downtown on College</span><span>Campus</span></p>
+  </div>
+</section>
+
+<section class="cafes" id="cafes" aria-labelledby="cf-h"><div class="wrap">
+  <h2 id="cf-h">Pick your cafe</h2>
+  <div class="tabs" role="tablist" aria-label="Cafes"><button type="button" role="tab" id="t-renwick" aria-controls="locpanel" aria-selected="true" data-loc="0">Renwick<span>Renwick Village Center, east side</span></button><button type="button" role="tab" id="t-downtown" aria-controls="locpanel" aria-selected="false" data-loc="1">Downtown<span>North College Avenue</span></button><button type="button" role="tab" id="t-campus" aria-controls="locpanel" aria-selected="false" data-loc="2">Campus<span>Closed for break</span></button></div>
+  <div class="panel" id="locpanel" role="tabpanel" aria-labelledby="t-renwick">
+    <div class="pl-main"><p class="pl-area" id="lArea"></p><p class="pl-addr" id="lAddr"></p><p id="lPhone"></p>
+      <div class="cta"><a class="btn btn-main" id="lDir" href="#">Directions</a><a class="btn btn-line" id="lCall" href="#">Call</a></div></div>
+    <div class="pl-hours"><p class="pl-lbl">Hours, all three cafes</p><table class="hours"><caption class="sr">Opening hours</caption><tbody><tr data-day="1"><th scope="row">Monday</th><td>7 AM to 6 PM</td></tr><tr data-day="2"><th scope="row">Tuesday</th><td>7 AM to 6 PM</td></tr><tr data-day="3"><th scope="row">Wednesday</th><td>7 AM to 6 PM</td></tr><tr data-day="4"><th scope="row">Thursday</th><td>7 AM to 6 PM</td></tr><tr data-day="5"><th scope="row">Friday</th><td>7 AM to 6 PM</td></tr><tr data-day="6"><th scope="row">Saturday</th><td>8 AM to 5 PM</td></tr><tr data-day="0" class=closed><th scope="row">Sunday</th><td>Closed</td></tr></tbody></table></div>
+    <div class="pl-note"><p class="pl-lbl">This holiday</p><p id="lHoliday"></p></div>
+  </div>
+</div></section>
+
+<section class="special-drink" aria-labelledby="sd-h"><div class="wrap sd-in">
+  <p class="sd-month">December drink</p>
+  <h2 id="sd-h">The Daddy Warbucks latte</h2>
+  <p>Made with Constellation Stage &amp; Screen for their production of Annie. Show your ticket for 10% off.</p>
+</div></section>
+
+<section class="menu" id="menu" aria-labelledby="mn-h"><div class="wrap mn-in">
+  <figure class="mn-pic"><img src="img/cr-latte.webp" alt="A latte with leaf art in a handmade ceramic cup on a wooden table" width="1000" height="619" loading="lazy" decoding="async"></figure>
+  <div>
+    <h2 id="mn-h">What we pour, what we bake</h2>
+    <div class="cols">
+      <div><h3>Coffee &amp; tea</h3><ul><li>Honey Bear latte</li><li>Mexican mocha</li><li>Samoan mocha</li><li>Cortado</li><li>Pour over</li><li>Hugo Tea, by the pot</li></ul></div>
+      <div><h3>From the kitchen</h3><ul><li>Quiche, one meat and one veggie</li><li>Galettes</li><li>Scones</li><li>Crumble bars</li><li>Macarons</li><li>Gluten-free bakes, daily</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="order" id="order" aria-labelledby="od-h"><div class="wrap">
+  <div class="od-head"><h2 id="od-h">Order ahead, grab it on the way</h2><p>Prices come from an online menu listing and may be out of date. You pay at pickup.</p></div>
+  <div class="cards" id="shop"></div>
+</div></section>
+
+<section class="special" id="special" aria-labelledby="sp-h"><div class="wrap sp-in">
+  <figure><img src="img/cr-croissant.webp" alt="A golden almond croissant on a wooden board next to a latte" width="1000" height="619" loading="lazy" decoding="async"></figure>
+  <div><h2 id="sp-h">Cakes and bulk pastries</h2>
+  <p>Celebration cakes, pastry trays and coffee boxes for the office. We need two full business days' notice, and pickup is at Renwick or Downtown.</p>
+  <p>If the online order is full for the day, email laura@crumblecoffee.com. We can often still fit you in.</p>
+  <a class="btn btn-line" href="mailto:laura@crumblecoffee.com">Email about an order</a></div>
+</div></section>
+
+<section class="story" aria-labelledby="sy-h"><div class="wrap sy-in">
+  <blockquote id="sy-h">"I loved being a musician, but I really love serving people coffee."</blockquote>
+  <p>Laura Edgar came to Bloomington after studying piano and helped open Crumble in 2013. Thirteen years and three cafes later, every pastry still comes out of our own kitchen.</p>
+</div></section>
+
+<section class="faq" aria-labelledby="fq-h"><div class="wrap">
+  <h2 id="fq-h">Small questions</h2>
+  <details><summary>Do you have dairy-free milk?</summary><p>Oat and almond, at every cafe.</p></details>
+  <details><summary>Is there anything gluten-free?</summary><p>Every day. Vegan and dairy-free bakes show up often too.</p></details>
+  <details><summary>Can I buy a gift card?</summary><p>In any cafe, or as an e-gift card online. Call 812-334-9044 to have one mailed.</p></details>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap foot-in"><p class="mark">crumble<span>coffee &amp; bakery</span></p><p>Renwick &middot; Downtown &middot; Campus. Bloomington, Indiana.</p>
+<p class="privacy">No tracking cookies, nothing loaded from other sites. Photos are licensed Pexels stock standing in for Crumble's own. Concept by <a href="https://builtbysahr.com" rel="noopener noreferrer">Built by SAHR</a>.</p></div></footer>
+<button class="btn btn-main boxbtn" id="boxBtn" type="button" data-open-box>Your order (<span data-count>0</span>)</button>
+<dialog id="boxDlg" aria-labelledby="boxTitle"><div class="dlg" id="boxView">
+<div class="dlg-top"><h2 id="boxTitle">Your order</h2><button class="x" type="button" data-close aria-label="Close">&times;</button></div>
+<ul class="lines" id="lines"></ul><div class="total"><span>Total</span><span id="total">$0.00</span></div>
+<form id="checkout"><label>Pickup at<select id="pLoc" required></select></label><div class="two"><label>Pickup day<select id="pDay" required></select></label><label>Time<select id="pTime" required></select></label></div>
+<label>Name<input id="pName" autocomplete="name" maxlength="60" required></label><label>Phone<input id="pPhone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" pattern="[0-9 ()+.-]{7,20}" required></label>
+<label>Notes for the kitchen<textarea id="pNote" rows="2" maxlength="200"></textarea></label>
+<p class="note">This is a design preview. Nothing is sent and nobody is charged. On the live site this order would go straight to the shop.</p>
+<button class="btn btn-main" type="submit" id="placeBtn">Place pickup order</button></form></div>
+<div class="dlg ok" id="okView" hidden><div class="dlg-top" style="width:100%"><span></span><button class="x" type="button" data-close aria-label="Close">&times;</button></div>
+<p>Order received (preview)</p><p class="ok-num" id="okNum"></p><p id="okText"></p><p class="note">You'd pay at the counter. Nothing was actually sent.</p>
+<button class="btn btn-main" type="button" data-close>Done</button></div></dialog>
+<dialog id="acctDlg" aria-labelledby="acctTitle"><div class="dlg" id="loginView">
+<div class="dlg-top"><h2 id="acctTitle">Sign in</h2><button class="x" type="button" data-close aria-label="Close">&times;</button></div>
+<p>Save your usual order, reorder in two taps, and earn a free treat every tenth order.</p>
+<button class="btn btn-main" type="button" id="demoLogin">Look around the demo account</button>
+<p class="note">Accounts aren't live in this preview. The demo account shows how saved orders and rewards would work.</p></div>
+<div class="dlg" id="acctView" hidden><div class="dlg-top"><h2>Welcome back</h2><button class="x" type="button" data-close aria-label="Close">&times;</button></div>
+<p class="note">Demo account with sample orders.</p>
+<div><b>Rewards</b><p class="note">3 of 10 orders. Seven more and the next one's on the house.</p><div class="punch" role="img" aria-label="3 of 10 stamps"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div><b>Recent orders</b><ul class="past"><li><span>Honey Bear latte, croissant</span><button class="link-btn" type="button" data-reorder="honeybear:1,croissant:1">Order again</button></li><li><span>Coffee box to go</span></li></ul></div>
+<button class="btn btn-line" type="button" id="logout">Sign out</button></div></dialog>
+<script>window.CFG={"key": "crumble", "box": "order", "days": {"1": [7, 18], "2": [7, 18], "3": [7, 18], "4": [7, 18], "5": [7, 18], "6": [8, 17]}, "closedText": "Closed now \u00b7 opens 7 AM weekdays, 8 AM Saturday", "items": [{"id": "honeybear", "n": "Honey Bear latte", "d": "One of the regulars\u2019 favorites.", "p": 4.1, "img": "img/cr-latte.webp"}, {"id": "latte", "n": "Latte", "d": "House espresso from Quarrymen, Indiana milk.", "p": 3.9, "img": "img/cr-latte.webp"}, {"id": "cortado", "n": "Cortado", "d": "Double shot with a little steamed milk.", "p": 3.25, "img": null}, {"id": "croissant", "n": "Croissant", "d": "Baked in our kitchen this morning.", "p": 3.75, "img": "img/cr-croissant.webp"}, {"id": "quiche", "n": "Quiche of the day", "d": "One meat, one vegetarian.", "p": 5.25, "img": null}, {"id": "box", "n": "Coffee box to go", "d": "96 oz, about twelve cups, with cups and fixings.", "p": 19, "img": "img/cr-cheers.webp"}], "locations": [{"name": "Renwick", "closed": false}, {"name": "Downtown", "closed": false}, {"name": "Campus", "closed": true}]};</script>
+<script>
+const LOCS = [{"id": "renwick", "name": "Renwick", "area": "Renwick Village Center, east side", "addr": "1567 S Piazza Dr, Bloomington, IN 47401", "phone": "812-334-9044", "tel": "+18123349044", "q": "Crumble+Coffee+1567+S+Piazza+Dr+Bloomington+IN", "holiday": "Christmas Eve 7 AM to 2 PM. Closed the 25th, back to regular hours Saturday the 26th. New Year\u2019s Day 8 AM to 2 PM.", "closed": false}, {"id": "downtown", "name": "Downtown", "area": "North College Avenue", "addr": "532 N College Ave, Bloomington, IN 47404", "phone": "812-287-8056", "tel": "+18122878056", "q": "Crumble+Coffee+532+N+College+Ave+Bloomington+IN", "holiday": "Christmas Eve 7 AM to 2 PM. Closed December 25 to 27 and New Year\u2019s Day.", "closed": false}, {"id": "campus", "name": "Campus", "area": "Swain Avenue, behind Mother Bear\u2019s", "addr": "316 S Swain Ave, Bloomington, IN 47401", "phone": "812-822-1679", "tel": "+18128221679", "q": "Crumble+Coffee+316+S+Swain+Ave+Bloomington+IN", "holiday": "Closed for winter break, December 20 to January 5. Back Wednesday, January 6.", "closed": true}];
+window.renderShop = S => {
+  const tabs = [...document.querySelectorAll('[data-loc]')], panel = document.getElementById('locpanel');
+  const show = i => { const l = LOCS[i];
+    tabs.forEach((t, j) => { t.setAttribute('aria-selected', i === j); t.tabIndex = i === j ? 0 : -1; });
+    panel.setAttribute('aria-labelledby', 't-' + l.id); panel.classList.toggle('closed', l.closed);
+    document.getElementById('lArea').textContent = l.area; document.getElementById('lAddr').textContent = l.addr;
+    document.getElementById('lPhone').textContent = l.phone; document.getElementById('lHoliday').textContent = l.holiday;
+    document.getElementById('lDir').href = 'https://www.google.com/maps/search/?api=1&query=' + l.q; document.getElementById('lCall').href = 'tel:' + l.tel; };
+  tabs.forEach((t, i) => { t.addEventListener('click', () => show(i)); t.addEventListener('keydown', e => { const k = {ArrowRight:1, ArrowLeft:-1}[e.key]; if (k) { const n = (i + k + 3) % 3; tabs[n].focus(); show(n); } }); });
+  show(0);
+  const g = document.getElementById('shop');
+  const draw = () => g.innerHTML = S.C.items.map(x => { const q = S.get(x.id); return `<article class="cd"><div class="cd-b"><h3>${S.esc(x.n)}</h3><p>${S.esc(x.d)}</p><div class="cd-row"><b>${S.money(x.p)}</b>${q ? `<span class="qty"><button type="button" data-dec="${x.id}" aria-label="One less ${S.esc(x.n)}">&minus;</button><output>${q}</output><button type="button" data-inc="${x.id}" aria-label="One more ${S.esc(x.n)}">+</button></span>` : `<button class="btn btn-main btn-sm" type="button" data-inc="${x.id}">Add</button>`}</div></div></article>`; }).join('');
+  S.onChange(draw); draw();
+};
+</script>
+<script>/* Shared engine for the bakery concepts: open-now, cart, pickup checkout, demo account.
+   Nothing here talks to a server. Orders and sign-ins are simulated and say so. */
+(() => {
+  const C = window.CFG, $ = id => document.getElementById(id), DAY = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const money = n => '$' + n.toFixed(2);
+  const fmt = h => { const H = Math.floor(h) % 24, m = Math.round((h % 1) * 60); return `${(H % 12) || 12}${m ? ':' + String(m).padStart(2, '0') : ''} ${H < 12 ? 'AM' : 'PM'}`; };
+  document.documentElement.classList.add('js');
+
+  /* open now */
+  const now = new Date(), dow = now.getDay(), hr = now.getHours() + now.getMinutes() / 60;
+  const openAt = (d, h) => { const t = C.days[d]; return t && h >= t[0] && h < t[1]; };
+  const yd = (dow + 6) % 7, yt = C.days[yd];
+  let status;
+  if (openAt(dow, hr)) status = `Open now, until ${fmt(C.days[dow][1])}`;
+  else if (yt && yt[1] > 24 && hr < yt[1] - 24) status = `Open now, until ${fmt(yt[1])}`;
+  else status = C.closedText;
+  const isOpen = status.startsWith('Open');
+  document.querySelectorAll('[data-open]').forEach(el => { el.textContent = status; el.classList.toggle('is-open', isOpen); });
+  document.querySelectorAll('.hours tr').forEach(tr => { if (+tr.dataset.day === dow) tr.classList.add('today'); });
+
+  /* reveal, one gentle rise, off for reduced motion */
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.rise').forEach(el => io.observe(el));
+  } else document.querySelectorAll('.rise').forEach(el => el.classList.add('in'));
+
+  /* cart */
+  const KEY = 'concept-cart-' + C.key;
+  let cart = {};
+  try { const raw = JSON.parse(localStorage.getItem(KEY) || '{}'); if (raw && typeof raw === 'object') for (const [id, q] of Object.entries(raw)) { const n = Math.floor(Number(q)); if (C.items.some(x => x.id === id) && n > 0 && n < 100) cart[id] = n; } } catch (e) { cart = {}; }
+  const items = () => Object.entries(cart).filter(([, q]) => q > 0).map(([id, q]) => ({ ...C.items.find(x => x.id === id), q })).filter(x => x.n);
+  const count = () => items().reduce((a, x) => a + x.q, 0);
+  const total = () => items().reduce((a, x) => a + x.q * x.p, 0);
+  const subs = [];
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) {} subs.forEach(f => f()); };
+  const api = {
+    C, esc, money, items, count, total,
+    get: id => cart[id] || 0,
+    add: (id, q = 1) => { cart[id] = Math.min(99, Math.max(0, (cart[id] || 0) + q)); save(); },
+    set: (id, q) => { cart[id] = Math.min(99, Math.max(0, Math.floor(Number(q)) || 0)); save(); },
+    addCustom: (item) => { if (!C.items.find(x => x.id === item.id)) C.items.push(item); cart[item.id] = (cart[item.id] || 0) + 1; save(); },
+    onChange: f => subs.push(f),
+    open: () => openBox()
+  };
+  window.SHOP = api;
+
+  const countEls = () => document.querySelectorAll('[data-count]').forEach(el => { el.textContent = count(); });
+  const boxBtn = $('boxBtn');
+  subs.push(() => { countEls(); if (boxBtn) boxBtn.classList.toggle('show', count() > 0); if (dlg.open) drawLines(); });
+
+  /* checkout */
+  const dlg = $('boxDlg');
+  const drawLines = () => {
+    const xs = items();
+    $('lines').innerHTML = xs.length ? xs.map(x => `<li>${x.img ? `<img src="${x.img}" alt="" width="56" height="56" loading="lazy">` : `<span class="noimg" aria-hidden="true">${esc(x.n[0])}</span>`}<div><b>${esc(x.n)}</b><span>${money(x.p)} each</span></div>
+      <span class="qty"><button type="button" data-dec="${x.id}" aria-label="One less ${esc(x.n)}">&minus;</button><output>${x.q}</output><button type="button" data-inc="${x.id}" aria-label="One more ${esc(x.n)}">+</button></span></li>`).join('')
+      : `<li class="empty">Nothing in your ${esc(C.box)} yet.</li>`;
+    $('total').textContent = money(total());
+    $('placeBtn').disabled = !xs.length;
+  };
+  const fillDays = () => {
+    const sel = $('pDay'); sel.innerHTML = '';
+    for (let i = 0; i < 8 && sel.options.length < 5; i++) {
+      const d = new Date(now); d.setDate(now.getDate() + i); const t = C.days[d.getDay()];
+      if (!t) continue;
+      if (i === 0 && hr > Math.min(t[1], 24) - 0.75) continue;
+      const label = i === 0 ? 'Today' : i === 1 ? 'Tomorrow' : DAY[d.getDay()];
+      sel.add(new Option(`${label}, ${d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}`, `${i}|${d.getDay()}|${label}`));
+    }
+    fillTimes();
+  };
+  const fillTimes = () => {
+    const [i, d] = $('pDay').value.split('|').map(Number), t = C.days[d], sel = $('pTime'); sel.innerHTML = '';
+    if (!t) return;
+    let start = t[0] + 0.25; if (i === 0) start = Math.max(start, Math.ceil((hr + 0.5) * 4) / 4);
+    for (let h = start; h <= Math.min(t[1], 24) - 0.25 && sel.options.length < 40; h += 0.25) sel.add(new Option(fmt(h), fmt(h)));
+  };
+  const openBox = () => {
+    $('boxView').hidden = false; $('okView').hidden = true; drawLines(); fillDays();
+    if (C.locations && $('pLoc')) { $('pLoc').innerHTML = C.locations.filter(l => !l.closed).map(l => `<option>${esc(l.name)}</option>`).join(''); }
+    dlg.showModal();
+  };
+  document.addEventListener('click', e => {
+    const t = e.target.closest('button,a'); if (!t) return;
+    if (t.dataset.inc) api.add(t.dataset.inc, 1);
+    else if (t.dataset.dec) api.add(t.dataset.dec, -1);
+    else if (t.matches('[data-open-box]')) { e.preventDefault(); openBox(); }
+    else if (t.matches('[data-close]')) t.closest('dialog').close();
+    else if (t.dataset.reorder) { t.dataset.reorder.split(',').forEach(p => { const [id, q] = p.split(':'); api.add(id, +q); }); $('acctDlg').close(); openBox(); }
+  });
+  $('pDay').addEventListener('change', fillTimes);
+  $('checkout').addEventListener('submit', e => {
+    e.preventDefault();
+    if (!items().length) return;
+    const [, , label] = $('pDay').value.split('|');
+    const where = C.locations && $('pLoc') ? ` at ${$('pLoc').value}` : '';
+    $('okNum').textContent = '#' + (1000 + Math.floor(Math.random() * 9000));
+    $('okText').textContent = `Thanks, ${$('pName').value.trim().split(' ')[0]}. Your order would be ready ${label.toLowerCase() === 'today' || label.toLowerCase() === 'tomorrow' ? label.toLowerCase() : 'on ' + label} at ${$('pTime').value}${where}.`;
+    cart = {}; save(); $('boxView').hidden = true; $('okView').hidden = false;
+  });
+  [dlg, $('acctDlg')].forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
+
+  /* demo account */
+  const acct = $('acctDlg');
+  const showAcct = on => { $('loginView').hidden = on; $('acctView').hidden = !on; };
+  document.querySelectorAll('[data-account]').forEach(b => b.addEventListener('click', () => { showAcct(sessionStorage.getItem(KEY + '-demo') === '1'); acct.showModal(); }));
+  $('demoLogin').addEventListener('click', () => { try { sessionStorage.setItem(KEY + '-demo', '1'); } catch (e) {} showAcct(true); });
+  
+  $('logout').addEventListener('click', () => { try { sessionStorage.removeItem(KEY + '-demo'); } catch (e) {} showAcct(false); });
+
+  /* per-site order interface */
+  if (window.renderShop) window.renderShop(api);
+  save();
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#pName,#pPhone,#pNote').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
